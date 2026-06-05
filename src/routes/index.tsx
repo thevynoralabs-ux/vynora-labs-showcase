@@ -148,12 +148,12 @@ function Index() {
             </div>
 
             <div className="reveal lg:col-span-4" style={{ animationDelay: "80ms" }}>
-              <article className="group flex h-full flex-col rounded-[24px] bg-zinc-900/60 p-10 ring-1 ring-white/5 transition-all duration-500 hover:ring-white/15">
-                <div className="mb-8 grid size-10 place-items-center rounded-lg bg-zinc-800">
-                  <div className="size-4 rounded-sm bg-zinc-100" />
+              <article className="group glass-card flex h-full flex-col rounded-[24px] p-10 transition-all duration-500 hover:border-purple-400/30">
+                <div className="mb-8 grid size-10 place-items-center rounded-lg bg-gradient-to-br from-purple-500/30 to-purple-800/30 ring-1 ring-purple-400/20">
+                  <div className="size-4 rounded-sm bg-gradient-to-br from-purple-300 to-purple-500" />
                 </div>
                 <h3 className="mb-3 text-2xl font-medium tracking-tight">Mobile Apps</h3>
-                <p className="text-pretty text-sm leading-relaxed text-zinc-500">
+                <p className="text-pretty text-sm leading-relaxed text-zinc-400">
                   Native performance meets seamless UX. We build for iOS and Android with zero compromise
                   on quality.
                 </p>
@@ -161,12 +161,12 @@ function Index() {
             </div>
 
             <div className="reveal lg:col-span-4" style={{ animationDelay: "120ms" }}>
-              <article className="group flex h-full flex-col rounded-[24px] bg-zinc-900/60 p-10 ring-1 ring-white/5 transition-all duration-500 hover:ring-white/15">
-                <div className="mb-8 grid size-10 place-items-center rounded-lg bg-zinc-800">
-                  <div className="size-4 rounded-full border-2 border-zinc-100" />
+              <article className="group glass-card flex h-full flex-col rounded-[24px] p-10 transition-all duration-500 hover:border-purple-400/30">
+                <div className="mb-8 grid size-10 place-items-center rounded-lg bg-gradient-to-br from-purple-500/30 to-purple-800/30 ring-1 ring-purple-400/20">
+                  <div className="size-4 rounded-full border-2 border-purple-200" />
                 </div>
                 <h3 className="mb-3 text-2xl font-medium tracking-tight">AI Agents</h3>
-                <p className="text-pretty text-sm leading-relaxed text-zinc-500">
+                <p className="text-pretty text-sm leading-relaxed text-zinc-400">
                   Custom LLM integrations and intelligent agents that automate complex cognitive workflows
                   end-to-end.
                 </p>
