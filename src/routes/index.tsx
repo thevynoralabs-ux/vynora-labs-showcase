@@ -343,7 +343,7 @@ function Index() {
             </div>
           </form>
         </div>
-        <div className="pointer-events-none absolute bottom-0 left-1/2 z-0 h-[400px] w-[800px] -translate-x-1/2 rounded-full bg-zinc-100/5 blur-[120px]" />
+        <div className="pointer-events-none absolute bottom-0 left-1/2 z-0 h-[400px] w-[800px] -translate-x-1/2 rounded-full bg-purple-500/20 blur-[120px]" />
       </section>
 
       {/* Footer */}
