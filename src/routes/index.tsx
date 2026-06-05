@@ -63,13 +63,13 @@ function Index() {
       </nav>
 
       {/* Hero */}
-      <section id="top" className="relative isolate overflow-hidden px-6 pb-40 pt-40 md:pt-48">
+      <section id="top" className="relative isolate overflow-hidden px-6 pb-64 pt-40 md:pb-80 md:pt-48">
         {/* Liquid ribbon background */}
         <img
           src={heroRender}
           alt=""
           aria-hidden="true"
-          className="pointer-events-none absolute inset-x-0 bottom-0 z-0 w-full select-none object-cover opacity-90 [mask-image:linear-gradient(to_top,black_55%,transparent_100%)]"
+          className="pointer-events-none absolute inset-x-0 -bottom-24 z-0 w-full translate-y-12 select-none object-cover opacity-90 [mask-image:linear-gradient(to_top,black_60%,transparent_100%)] md:-bottom-32"
         />
         <div className="pointer-events-none absolute inset-0 z-0 bg-[radial-gradient(ellipse_at_50%_30%,rgba(168,85,247,0.18),transparent_60%)]" />
 
@@ -86,8 +86,8 @@ function Index() {
             <span className="iridescent-text">Delivering Solutions.</span>
           </h1>
           <p
-            className="reveal mx-auto mb-12 max-w-[52ch] text-pretty text-base text-zinc-400 md:text-lg"
-            style={{ animationDelay: "120ms" }}
+            className="reveal mx-auto mb-12 max-w-[52ch] text-pretty text-base text-zinc-200 drop-shadow-[0_2px_12px_rgba(0,0,0,0.95)] md:text-lg"
+            style={{ animationDelay: "120ms", textShadow: "0 2px 20px rgba(0,0,0,0.9), 0 0 40px rgba(0,0,0,0.8)" }}
           >
             We turn bold ideas into modern web, mobile, AI and automation systems that don&apos;t just
             look amazing — they grow your business fast.
