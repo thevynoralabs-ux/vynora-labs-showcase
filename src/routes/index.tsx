@@ -331,18 +331,14 @@ function Index() {
             <div className="flex justify-center pt-6">
               <button
                 type="submit"
-                className="group inline-flex items-center gap-3 rounded-full bg-zinc-100 px-10 py-4 text-sm font-medium text-zinc-950 ring-1 ring-zinc-100 transition-all hover:scale-[1.02] hover:bg-zinc-200"
+                className="group inline-flex items-center gap-3 rounded-full bg-white py-2 pl-8 pr-2 text-sm font-medium text-zinc-950 shadow-[0_10px_40px_-10px_rgba(168,85,247,0.6)] transition-all hover:scale-[1.02]"
               >
                 Send Inquiry
-                <svg
-                  className="size-4 opacity-60 transition-transform group-hover:translate-x-0.5"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                >
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M17.25 8.25L21 12l-3.75 3.75M21 12H3" />
-                </svg>
+                <span className="grid size-9 place-items-center rounded-full bg-gradient-to-br from-purple-400 to-purple-600 transition-transform group-hover:rotate-45">
+                  <svg className="size-4 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </span>
               </button>
             </div>
           </form>
