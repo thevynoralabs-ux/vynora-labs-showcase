@@ -1,29 +1,386 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { useReveal } from "@/hooks/use-reveal";
+import heroRender from "@/assets/hero-render.jpg";
+import automationGraph from "@/assets/automation-graph.jpg";
+import productEther from "@/assets/product-ether.jpg";
+import productAura from "@/assets/product-aura.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Your App" },
-      { name: "description", content: "Replace this with a one-sentence description of your app." },
-      { property: "og:title", content: "Your App" },
-      { property: "og:description", content: "Replace this with a one-sentence description of your app." },
+      { title: "Vynora Labs — Building Products. Delivering Solutions." },
+      {
+        name: "description",
+        content:
+          "Vynora Labs is a software studio engineering high-performance web, mobile, AI, and automation systems for forward-thinking teams.",
+      },
+      { property: "og:title", content: "Vynora Labs — Building Products. Delivering Solutions." },
+      {
+        property: "og:description",
+        content:
+          "A software studio crafting precision-engineered web, mobile, AI, and automation products.",
+      },
+      { property: "og:type", content: "website" },
     ],
   }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
+  useReveal();
+
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <main className="min-h-screen overflow-x-hidden selection:bg-zinc-100 selection:text-zinc-950">
+      {/* Ambient background */}
+      <div className="dot-grid pointer-events-none fixed inset-0 z-0 opacity-50" />
+      <div className="radial-glow pointer-events-none fixed inset-x-0 top-0 z-0 h-[80vh]" />
+
+      {/* Nav */}
+      <nav className="fixed top-0 z-50 w-full border-b border-white/5 bg-zinc-950/60 backdrop-blur-md">
+        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6">
+          <a href="#top" className="flex items-center gap-2 text-lg font-medium tracking-tight">
+            <span className="grid size-6 place-items-center rounded-md bg-zinc-100 text-[11px] font-bold text-zinc-950">
+              V
+            </span>
+            Vynora Labs
+          </a>
+          <div className="hidden items-center gap-8 md:flex">
+            <a href="#services" className="text-sm text-zinc-400 transition-colors hover:text-zinc-100">
+              Services
+            </a>
+            <a href="#products" className="text-sm text-zinc-400 transition-colors hover:text-zinc-100">
+              Products
+            </a>
+            <a href="#why" className="text-sm text-zinc-400 transition-colors hover:text-zinc-100">
+              Expertise
+            </a>
+          </div>
+          <a
+            href="#contact"
+            className="rounded-full bg-zinc-100 px-4 py-2 text-sm font-medium text-zinc-950 ring-1 ring-zinc-100 transition-all hover:scale-[1.02] hover:bg-zinc-200"
+          >
+            Get In Touch
+          </a>
+        </div>
+      </nav>
+
+      {/* Hero */}
+      <section id="top" className="relative z-10 px-6 pb-32 pt-44 md:pt-56">
+        <div className="mx-auto max-w-7xl text-center">
+          <span className="reveal mb-8 inline-block rounded-full border border-white/10 bg-white/[0.02] px-3 py-1 text-[10px] font-medium uppercase tracking-[0.25em] text-zinc-400">
+            Studio Excellence
+          </span>
+          <h1 className="reveal mx-auto mb-10 max-w-[18ch] text-balance text-5xl font-medium leading-[0.95] tracking-tight md:text-7xl lg:text-[112px]">
+            Building Products. <span className="text-zinc-500">Delivering Solutions.</span>
+          </h1>
+          <p
+            className="reveal mx-auto mb-12 max-w-[52ch] text-pretty text-base text-zinc-400 md:text-xl"
+            style={{ animationDelay: "120ms" }}
+          >
+            We engineer high-performance digital experiences at the intersection of aesthetic precision
+            and technical sophistication.
+          </p>
+          <div
+            className="reveal mb-20 flex flex-wrap items-center justify-center gap-3"
+            style={{ animationDelay: "200ms" }}
+          >
+            <a
+              href="#contact"
+              className="group inline-flex items-center gap-2 rounded-full bg-zinc-100 px-6 py-3 text-sm font-medium text-zinc-950 ring-1 ring-zinc-100 transition-all hover:scale-[1.02] hover:bg-zinc-200"
+            >
+              Get In Touch
+              <svg
+                className="size-4 transition-transform group-hover:translate-x-0.5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+              >
+                <path strokeLinecap="round" strokeLinejoin="round" d="M17.25 8.25L21 12l-3.75 3.75M21 12H3" />
+              </svg>
+            </a>
+            <a
+              href="#services"
+              className="rounded-full border border-white/10 bg-white/[0.03] px-6 py-3 text-sm font-medium text-zinc-200 transition-colors hover:bg-white/[0.06]"
+            >
+              Our Capabilities
+            </a>
+          </div>
+
+          <div className="reveal relative mx-auto w-full max-w-6xl" style={{ animationDelay: "320ms" }}>
+            <div className="overflow-hidden rounded-[24px] outline outline-1 -outline-offset-1 outline-white/5">
+              <img
+                src={heroRender}
+                alt="Cinematic anodized aluminum render representing Vynora Labs craftsmanship"
+                width={1920}
+                height={1080}
+                className="aspect-[21/9] w-full object-cover"
+              />
+            </div>
+            <div className="pointer-events-none absolute -inset-x-10 -bottom-20 h-40 bg-zinc-100/5 blur-[100px]" />
+          </div>
+        </div>
+      </section>
+
+      {/* Services */}
+      <section id="services" className="relative z-10 px-6 py-32 md:py-40">
+        <div className="mx-auto max-w-7xl">
+          <div className="reveal mb-16 flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
+            <div>
+              <span className="mb-4 block text-[10px] font-medium uppercase tracking-[0.25em] text-zinc-500">
+                Core Expertise
+              </span>
+              <h2 className="max-w-[20ch] text-balance text-4xl font-medium tracking-tight md:text-5xl">
+                Four disciplines. One uncompromising standard.
+              </h2>
+            </div>
+            <p className="max-w-sm text-pretty text-zinc-400">
+              From foundational platforms to autonomous systems, every engagement is engineered with the
+              same attention to detail.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
+            <div className="reveal lg:col-span-8">
+              <article className="group glass-card flex h-full flex-col justify-between overflow-hidden rounded-[24px] p-10 ring-1 ring-white/5 transition-all duration-500 hover:ring-white/15 md:p-12">
+                <div>
+                  <span className="mb-4 block text-[10px] font-medium uppercase tracking-[0.25em] text-zinc-500">
+                    Web Development
+                  </span>
+                  <h3 className="mb-6 max-w-[16ch] text-balance text-3xl font-medium tracking-tight md:text-4xl">
+                    Web Architecture & Future-Proof Platforms
+                  </h3>
+                </div>
+                <p className="max-w-[44ch] text-pretty text-zinc-400 md:text-lg">
+                  From headless architectures to real-time interactive systems, we build foundations
+                  that scale with your vision.
+                </p>
+              </article>
+            </div>
+
+            <div className="reveal lg:col-span-4" style={{ animationDelay: "80ms" }}>
+              <article className="group flex h-full flex-col rounded-[24px] bg-zinc-900/60 p-10 ring-1 ring-white/5 transition-all duration-500 hover:ring-white/15">
+                <div className="mb-8 grid size-10 place-items-center rounded-lg bg-zinc-800">
+                  <div className="size-4 rounded-sm bg-zinc-100" />
+                </div>
+                <h3 className="mb-3 text-2xl font-medium tracking-tight">Mobile Apps</h3>
+                <p className="text-pretty text-sm leading-relaxed text-zinc-500">
+                  Native performance meets seamless UX. We build for iOS and Android with zero compromise
+                  on quality.
+                </p>
+              </article>
+            </div>
+
+            <div className="reveal lg:col-span-4" style={{ animationDelay: "120ms" }}>
+              <article className="group flex h-full flex-col rounded-[24px] bg-zinc-900/60 p-10 ring-1 ring-white/5 transition-all duration-500 hover:ring-white/15">
+                <div className="mb-8 grid size-10 place-items-center rounded-lg bg-zinc-800">
+                  <div className="size-4 rounded-full border-2 border-zinc-100" />
+                </div>
+                <h3 className="mb-3 text-2xl font-medium tracking-tight">AI Agents</h3>
+                <p className="text-pretty text-sm leading-relaxed text-zinc-500">
+                  Custom LLM integrations and intelligent agents that automate complex cognitive workflows
+                  end-to-end.
+                </p>
+              </article>
+            </div>
+
+            <div className="reveal lg:col-span-8" style={{ animationDelay: "160ms" }}>
+              <article className="group glass-card flex h-full flex-col items-center gap-10 overflow-hidden rounded-[24px] p-10 ring-1 ring-white/5 transition-all duration-500 hover:ring-white/15 md:flex-row md:p-12">
+                <div className="flex-1">
+                  <span className="mb-4 block text-[10px] font-medium uppercase tracking-[0.25em] text-zinc-500">
+                    Automation
+                  </span>
+                  <h3 className="mb-4 text-3xl font-medium tracking-tight">Intelligent Automation</h3>
+                  <p className="text-pretty text-zinc-400">
+                    Eliminating operational friction through custom middleware and autonomous service
+                    orchestration.
+                  </p>
+                </div>
+                <div className="w-full overflow-hidden rounded-[16px] outline outline-1 -outline-offset-1 outline-white/5 md:w-1/2">
+                  <img
+                    src={automationGraph}
+                    alt="Automation node graph"
+                    width={1024}
+                    height={768}
+                    loading="lazy"
+                    className="aspect-[4/3] w-full object-cover"
+                  />
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Products */}
+      <section id="products" className="relative z-10 bg-zinc-950 px-6 py-32 md:py-40">
+        <div className="mx-auto max-w-7xl">
+          <div className="reveal mb-16 flex flex-col justify-between gap-8 md:mb-20 md:flex-row md:items-end">
+            <div className="max-w-[44ch]">
+              <span className="mb-4 block text-[10px] font-medium uppercase tracking-[0.25em] text-zinc-500">
+                Our Products
+              </span>
+              <h2 className="mb-6 text-balance text-4xl font-medium tracking-tight md:text-5xl">
+                Internal Labs.
+              </h2>
+              <p className="text-pretty text-lg text-zinc-400">
+                We don&apos;t just build for others. We incubate our own suite of tools designed to solve
+                the problems we encounter every day.
+              </p>
+            </div>
+            <span className="font-mono text-sm uppercase tracking-widest text-zinc-600">
+              Coming Winter 2026
+            </span>
+          </div>
+
+          <div className="grid grid-cols-1 gap-10 md:grid-cols-2 md:gap-12">
+            {[
+              {
+                title: "Project Ether",
+                desc: "The ultimate command center for distributed engineering teams.",
+                img: productEther,
+                badge: "Q4 2026",
+              },
+              {
+                title: "Aura Insights",
+                desc: "Predictive analytics powered by proprietary neural architectures.",
+                img: productAura,
+                badge: "Private Beta",
+              },
+            ].map((p, i) => (
+              <article
+                key={p.title}
+                className="reveal group cursor-default"
+                style={{ animationDelay: `${i * 100}ms` }}
+              >
+                <div className="mb-8 overflow-hidden rounded-[24px] bg-zinc-900 outline outline-1 -outline-offset-1 outline-white/5">
+                  <img
+                    src={p.img}
+                    alt={p.title}
+                    width={1280}
+                    height={800}
+                    loading="lazy"
+                    className="aspect-[16/10] w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                  />
+                </div>
+                <div className="flex items-start justify-between gap-6">
+                  <div>
+                    <h4 className="mb-2 text-xl font-medium tracking-tight">{p.title}</h4>
+                    <p className="text-sm text-zinc-500">{p.desc}</p>
+                  </div>
+                  <span className="shrink-0 rounded-full border border-white/10 px-3 py-1 text-[10px] font-medium uppercase tracking-widest text-zinc-400">
+                    {p.badge}
+                  </span>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Stats */}
+      <section id="why" className="relative z-10 border-y border-white/5 px-6 py-32 md:py-40">
+        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-12 md:grid-cols-4">
+          {[
+            { n: "42", l: "Products Shipped" },
+            { n: "9", l: "Fortune 500 Partners" },
+            { n: "12ms", l: "Average Latency" },
+            { n: "100%", l: "In-House Talent" },
+          ].map((s, i) => (
+            <div key={s.l} className="reveal" style={{ animationDelay: `${i * 80}ms` }}>
+              <p className="mb-2 text-5xl font-medium tracking-tighter md:text-6xl">{s.n}</p>
+              <p className="text-[10px] uppercase tracking-[0.25em] text-zinc-500">{s.l}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section id="contact" className="relative z-10 px-6 py-32 md:py-48">
+        <div className="reveal glass-card relative z-10 mx-auto max-w-3xl rounded-[32px] p-10 ring-1 ring-white/10 md:p-20">
+          <div className="mb-12 text-center md:mb-16">
+            <span className="mb-4 block text-[10px] font-medium uppercase tracking-[0.25em] text-zinc-500">
+              Contact
+            </span>
+            <h2 className="mb-4 text-4xl font-medium tracking-tight">Inquire.</h2>
+            <p className="text-zinc-400">Secure a consultation for your next venture.</p>
+          </div>
+
+          <form className="space-y-8" onSubmit={(e) => e.preventDefault()}>
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
+              <div className="space-y-2">
+                <label className="block px-1 text-[10px] font-medium uppercase tracking-[0.25em] text-zinc-500">
+                  Identity
+                </label>
+                <input
+                  type="text"
+                  placeholder="Full Name"
+                  className="w-full border-b border-zinc-800 bg-transparent py-3 text-sm transition-colors focus:border-zinc-100 focus:outline-none"
+                />
+              </div>
+              <div className="space-y-2">
+                <label className="block px-1 text-[10px] font-medium uppercase tracking-[0.25em] text-zinc-500">
+                  Contact
+                </label>
+                <input
+                  type="email"
+                  placeholder="Email Address"
+                  className="w-full border-b border-zinc-800 bg-transparent py-3 text-sm transition-colors focus:border-zinc-100 focus:outline-none"
+                />
+              </div>
+            </div>
+            <div className="space-y-2">
+              <label className="block px-1 text-[10px] font-medium uppercase tracking-[0.25em] text-zinc-500">
+                The Brief
+              </label>
+              <textarea
+                placeholder="How can we help?"
+                rows={3}
+                className="w-full resize-none border-b border-zinc-800 bg-transparent py-3 text-sm transition-colors focus:border-zinc-100 focus:outline-none"
+              />
+            </div>
+            <div className="flex justify-center pt-6">
+              <button
+                type="submit"
+                className="group inline-flex items-center gap-3 rounded-full bg-zinc-100 px-10 py-4 text-sm font-medium text-zinc-950 ring-1 ring-zinc-100 transition-all hover:scale-[1.02] hover:bg-zinc-200"
+              >
+                Send Inquiry
+                <svg
+                  className="size-4 opacity-60 transition-transform group-hover:translate-x-0.5"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                >
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M17.25 8.25L21 12l-3.75 3.75M21 12H3" />
+                </svg>
+              </button>
+            </div>
+          </form>
+        </div>
+        <div className="pointer-events-none absolute bottom-0 left-1/2 z-0 h-[400px] w-[800px] -translate-x-1/2 rounded-full bg-zinc-100/5 blur-[120px]" />
+      </section>
+
+      {/* Footer */}
+      <footer className="relative z-10 border-t border-white/5 px-6 py-16">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-8 md:flex-row">
+          <div className="flex items-center gap-4">
+            <span className="text-sm font-medium tracking-tight">Vynora Labs</span>
+            <span className="font-mono text-xs text-zinc-600">© 2026</span>
+          </div>
+          <div className="flex gap-10">
+            {["Twitter", "LinkedIn", "GitHub"].map((s) => (
+              <a
+                key={s}
+                href="#"
+                className="text-[10px] uppercase tracking-[0.25em] text-zinc-500 transition-colors hover:text-zinc-100"
+              >
+                {s}
+              </a>
+            ))}
+          </div>
+        </div>
+      </footer>
+    </main>
   );
 }
