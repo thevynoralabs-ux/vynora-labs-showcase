@@ -119,7 +119,7 @@ function Index() {
               <span className="mb-4 block text-[10px] font-medium uppercase tracking-[0.25em] text-zinc-500">
                 Core Expertise
               </span>
-              <h2 className="max-w-[20ch] text-balance text-4xl font-medium tracking-tight md:text-5xl">
+              <h2 className="iridescent-text max-w-[20ch] text-balance text-4xl font-semibold tracking-tight md:text-5xl">
                 Four disciplines. One uncompromising standard.
               </h2>
             </div>
@@ -202,14 +202,14 @@ function Index() {
       </section>
 
       {/* Products */}
-      <section id="products" className="relative z-10 bg-zinc-950 px-6 py-32 md:py-40">
+      <section id="products" className="relative z-10 px-6 py-32 md:py-40">
         <div className="mx-auto max-w-7xl">
           <div className="reveal mb-16 flex flex-col justify-between gap-8 md:mb-20 md:flex-row md:items-end">
             <div className="max-w-[44ch]">
               <span className="mb-4 block text-[10px] font-medium uppercase tracking-[0.25em] text-zinc-500">
                 Our Products
               </span>
-              <h2 className="mb-6 text-balance text-4xl font-medium tracking-tight md:text-5xl">
+              <h2 className="iridescent-text mb-6 text-balance text-5xl font-semibold tracking-tight md:text-6xl">
                 Internal Labs.
               </h2>
               <p className="text-pretty text-lg text-zinc-400">
@@ -277,7 +277,7 @@ function Index() {
             { n: "100%", l: "In-House Talent" },
           ].map((s, i) => (
             <div key={s.l} className="reveal" style={{ animationDelay: `${i * 80}ms` }}>
-              <p className="mb-2 text-5xl font-medium tracking-tighter md:text-6xl">{s.n}</p>
+              <p className="iridescent-text mb-2 text-5xl font-semibold tracking-tighter md:text-6xl">{s.n}</p>
               <p className="text-[10px] uppercase tracking-[0.25em] text-zinc-500">{s.l}</p>
             </div>
           ))}
@@ -291,7 +291,7 @@ function Index() {
             <span className="mb-4 block text-[10px] font-medium uppercase tracking-[0.25em] text-zinc-500">
               Contact
             </span>
-            <h2 className="mb-4 text-4xl font-medium tracking-tight">Inquire.</h2>
+            <h2 className="iridescent-text mb-4 text-5xl font-semibold tracking-tight">Inquire.</h2>
             <p className="text-zinc-400">Secure a consultation for your next venture.</p>
           </div>
 
