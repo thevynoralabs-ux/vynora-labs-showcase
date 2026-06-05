@@ -86,8 +86,8 @@ function Index() {
             <span className="iridescent-text">Delivering Solutions.</span>
           </h1>
           <p
-            className="reveal mx-auto mb-12 max-w-[52ch] text-pretty text-base text-zinc-400 md:text-lg"
-            style={{ animationDelay: "120ms" }}
+            className="reveal mx-auto mb-12 max-w-[52ch] text-pretty text-base text-zinc-200 drop-shadow-[0_2px_12px_rgba(0,0,0,0.95)] md:text-lg"
+            style={{ animationDelay: "120ms", textShadow: "0 2px 20px rgba(0,0,0,0.9), 0 0 40px rgba(0,0,0,0.8)" }}
           >
             We turn bold ideas into modern web, mobile, AI and automation systems that don&apos;t just
             look amazing — they grow your business fast.
