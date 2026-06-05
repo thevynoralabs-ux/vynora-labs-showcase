@@ -30,55 +30,67 @@ function Index() {
   useReveal();
 
   return (
-    <main className="min-h-screen overflow-x-hidden selection:bg-zinc-100 selection:text-zinc-950">
-      {/* Ambient background */}
-      <div className="dot-grid pointer-events-none fixed inset-0 z-0 opacity-50" />
-      <div className="radial-glow pointer-events-none fixed inset-x-0 top-0 z-0 h-[80vh]" />
-
+    <main className="relative min-h-screen overflow-x-hidden bg-black selection:bg-purple-300 selection:text-zinc-950">
       {/* Nav */}
-      <nav className="fixed top-0 z-50 w-full border-b border-white/5 bg-zinc-950/60 backdrop-blur-md">
+      <nav className="fixed top-0 z-50 w-full border-b border-white/5 bg-black/60 backdrop-blur-md">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6">
-          <a href="#top" className="flex items-center gap-2 text-lg font-medium tracking-tight">
-            <span className="grid size-6 place-items-center rounded-md bg-zinc-100 text-[11px] font-bold text-zinc-950">
-              V
-            </span>
-            Vynora Labs
+          <a href="#top" className="flex items-baseline gap-1 text-lg font-semibold tracking-tight">
+            <span className="iridescent-text">Vynora</span>
+            <span className="text-zinc-300">Labs</span>
+            <sup className="text-[10px] text-purple-400">®</sup>
           </a>
           <div className="hidden items-center gap-8 md:flex">
-            <a href="#services" className="text-sm text-zinc-400 transition-colors hover:text-zinc-100">
+            <a href="#top" className="text-sm text-zinc-100 transition-colors hover:text-purple-300">
+              Home
+            </a>
+            <a href="#services" className="text-sm text-zinc-400 transition-colors hover:text-purple-300">
               Services
             </a>
-            <a href="#products" className="text-sm text-zinc-400 transition-colors hover:text-zinc-100">
+            <a href="#products" className="text-sm text-zinc-400 transition-colors hover:text-purple-300">
               Products
             </a>
-            <a href="#why" className="text-sm text-zinc-400 transition-colors hover:text-zinc-100">
+            <a href="#why" className="text-sm text-zinc-400 transition-colors hover:text-purple-300">
               Expertise
             </a>
           </div>
           <a
             href="#contact"
-            className="rounded-full bg-zinc-100 px-4 py-2 text-sm font-medium text-zinc-950 ring-1 ring-zinc-100 transition-all hover:scale-[1.02] hover:bg-zinc-200"
+            className="text-sm font-medium text-zinc-100 transition-colors hover:text-purple-300"
           >
-            Get In Touch
+            Contact Us
           </a>
         </div>
       </nav>
 
       {/* Hero */}
-      <section id="top" className="relative z-10 px-6 pb-32 pt-44 md:pt-56">
-        <div className="mx-auto max-w-7xl text-center">
-          <span className="reveal mb-8 inline-block rounded-full border border-white/10 bg-white/[0.02] px-3 py-1 text-[10px] font-medium uppercase tracking-[0.25em] text-zinc-400">
-            Studio Excellence
-          </span>
-          <h1 className="reveal mx-auto mb-10 max-w-[18ch] text-balance text-5xl font-medium leading-[0.95] tracking-tight md:text-7xl lg:text-[112px]">
-            Building Products. <span className="text-zinc-500">Delivering Solutions.</span>
+      <section id="top" className="relative isolate overflow-hidden px-6 pb-40 pt-40 md:pt-48">
+        {/* Liquid ribbon background */}
+        <img
+          src={heroRender}
+          alt=""
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 bottom-0 z-0 w-full select-none object-cover opacity-90 [mask-image:linear-gradient(to_top,black_55%,transparent_100%)]"
+        />
+        <div className="pointer-events-none absolute inset-0 z-0 bg-[radial-gradient(ellipse_at_50%_30%,rgba(168,85,247,0.18),transparent_60%)]" />
+
+        <div className="relative z-10 mx-auto max-w-7xl text-center">
+          <div className="reveal mb-8 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3 py-1.5 backdrop-blur-md">
+            <span className="grid size-5 place-items-center rounded-md bg-gradient-to-br from-purple-400 to-purple-700 text-[10px]">
+              ⚡
+            </span>
+            <span className="text-xs text-zinc-300">Used by founders. Loved by devs.</span>
+          </div>
+          <h1 className="reveal mx-auto mb-8 max-w-[20ch] text-balance text-5xl font-semibold leading-[1.02] tracking-tight md:text-7xl lg:text-[96px]">
+            <span className="iridescent-text">Building Products.</span>
+            <br />
+            <span className="iridescent-text">Delivering Solutions.</span>
           </h1>
           <p
-            className="reveal mx-auto mb-12 max-w-[52ch] text-pretty text-base text-zinc-400 md:text-xl"
+            className="reveal mx-auto mb-12 max-w-[52ch] text-pretty text-base text-zinc-400 md:text-lg"
             style={{ animationDelay: "120ms" }}
           >
-            We engineer high-performance digital experiences at the intersection of aesthetic precision
-            and technical sophistication.
+            We turn bold ideas into modern web, mobile, AI and automation systems that don&apos;t just
+            look amazing — they grow your business fast.
           </p>
           <div
             className="reveal mb-20 flex flex-wrap items-center justify-center gap-3"
@@ -86,38 +98,15 @@ function Index() {
           >
             <a
               href="#contact"
-              className="group inline-flex items-center gap-2 rounded-full bg-zinc-100 px-6 py-3 text-sm font-medium text-zinc-950 ring-1 ring-zinc-100 transition-all hover:scale-[1.02] hover:bg-zinc-200"
+              className="group inline-flex items-center gap-3 rounded-full bg-white py-2 pl-6 pr-2 text-sm font-medium text-zinc-950 shadow-[0_10px_40px_-10px_rgba(168,85,247,0.6)] transition-all hover:scale-[1.02]"
             >
               Get In Touch
-              <svg
-                className="size-4 transition-transform group-hover:translate-x-0.5"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-              >
-                <path strokeLinecap="round" strokeLinejoin="round" d="M17.25 8.25L21 12l-3.75 3.75M21 12H3" />
-              </svg>
+              <span className="grid size-9 place-items-center rounded-full bg-gradient-to-br from-purple-400 to-purple-600 transition-transform group-hover:rotate-45">
+                <svg className="size-4 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M7 17L17 7M9 7h8v8" />
+                </svg>
+              </span>
             </a>
-            <a
-              href="#services"
-              className="rounded-full border border-white/10 bg-white/[0.03] px-6 py-3 text-sm font-medium text-zinc-200 transition-colors hover:bg-white/[0.06]"
-            >
-              Our Capabilities
-            </a>
-          </div>
-
-          <div className="reveal relative mx-auto w-full max-w-6xl" style={{ animationDelay: "320ms" }}>
-            <div className="overflow-hidden rounded-[24px] outline outline-1 -outline-offset-1 outline-white/5">
-              <img
-                src={heroRender}
-                alt="Cinematic anodized aluminum render representing Vynora Labs craftsmanship"
-                width={1920}
-                height={1080}
-                className="aspect-[21/9] w-full object-cover"
-              />
-            </div>
-            <div className="pointer-events-none absolute -inset-x-10 -bottom-20 h-40 bg-zinc-100/5 blur-[100px]" />
           </div>
         </div>
       </section>
@@ -130,7 +119,7 @@ function Index() {
               <span className="mb-4 block text-[10px] font-medium uppercase tracking-[0.25em] text-zinc-500">
                 Core Expertise
               </span>
-              <h2 className="max-w-[20ch] text-balance text-4xl font-medium tracking-tight md:text-5xl">
+              <h2 className="iridescent-text max-w-[20ch] text-balance text-4xl font-semibold tracking-tight md:text-5xl">
                 Four disciplines. One uncompromising standard.
               </h2>
             </div>
@@ -159,12 +148,12 @@ function Index() {
             </div>
 
             <div className="reveal lg:col-span-4" style={{ animationDelay: "80ms" }}>
-              <article className="group flex h-full flex-col rounded-[24px] bg-zinc-900/60 p-10 ring-1 ring-white/5 transition-all duration-500 hover:ring-white/15">
-                <div className="mb-8 grid size-10 place-items-center rounded-lg bg-zinc-800">
-                  <div className="size-4 rounded-sm bg-zinc-100" />
+              <article className="group glass-card flex h-full flex-col rounded-[24px] p-10 transition-all duration-500 hover:border-purple-400/30">
+                <div className="mb-8 grid size-10 place-items-center rounded-lg bg-gradient-to-br from-purple-500/30 to-purple-800/30 ring-1 ring-purple-400/20">
+                  <div className="size-4 rounded-sm bg-gradient-to-br from-purple-300 to-purple-500" />
                 </div>
                 <h3 className="mb-3 text-2xl font-medium tracking-tight">Mobile Apps</h3>
-                <p className="text-pretty text-sm leading-relaxed text-zinc-500">
+                <p className="text-pretty text-sm leading-relaxed text-zinc-400">
                   Native performance meets seamless UX. We build for iOS and Android with zero compromise
                   on quality.
                 </p>
@@ -172,12 +161,12 @@ function Index() {
             </div>
 
             <div className="reveal lg:col-span-4" style={{ animationDelay: "120ms" }}>
-              <article className="group flex h-full flex-col rounded-[24px] bg-zinc-900/60 p-10 ring-1 ring-white/5 transition-all duration-500 hover:ring-white/15">
-                <div className="mb-8 grid size-10 place-items-center rounded-lg bg-zinc-800">
-                  <div className="size-4 rounded-full border-2 border-zinc-100" />
+              <article className="group glass-card flex h-full flex-col rounded-[24px] p-10 transition-all duration-500 hover:border-purple-400/30">
+                <div className="mb-8 grid size-10 place-items-center rounded-lg bg-gradient-to-br from-purple-500/30 to-purple-800/30 ring-1 ring-purple-400/20">
+                  <div className="size-4 rounded-full border-2 border-purple-200" />
                 </div>
                 <h3 className="mb-3 text-2xl font-medium tracking-tight">AI Agents</h3>
-                <p className="text-pretty text-sm leading-relaxed text-zinc-500">
+                <p className="text-pretty text-sm leading-relaxed text-zinc-400">
                   Custom LLM integrations and intelligent agents that automate complex cognitive workflows
                   end-to-end.
                 </p>
@@ -213,14 +202,14 @@ function Index() {
       </section>
 
       {/* Products */}
-      <section id="products" className="relative z-10 bg-zinc-950 px-6 py-32 md:py-40">
+      <section id="products" className="relative z-10 px-6 py-32 md:py-40">
         <div className="mx-auto max-w-7xl">
           <div className="reveal mb-16 flex flex-col justify-between gap-8 md:mb-20 md:flex-row md:items-end">
             <div className="max-w-[44ch]">
               <span className="mb-4 block text-[10px] font-medium uppercase tracking-[0.25em] text-zinc-500">
                 Our Products
               </span>
-              <h2 className="mb-6 text-balance text-4xl font-medium tracking-tight md:text-5xl">
+              <h2 className="iridescent-text mb-6 text-balance text-5xl font-semibold tracking-tight md:text-6xl">
                 Internal Labs.
               </h2>
               <p className="text-pretty text-lg text-zinc-400">
@@ -288,7 +277,7 @@ function Index() {
             { n: "100%", l: "In-House Talent" },
           ].map((s, i) => (
             <div key={s.l} className="reveal" style={{ animationDelay: `${i * 80}ms` }}>
-              <p className="mb-2 text-5xl font-medium tracking-tighter md:text-6xl">{s.n}</p>
+              <p className="iridescent-text mb-2 text-5xl font-semibold tracking-tighter md:text-6xl">{s.n}</p>
               <p className="text-[10px] uppercase tracking-[0.25em] text-zinc-500">{s.l}</p>
             </div>
           ))}
@@ -302,7 +291,7 @@ function Index() {
             <span className="mb-4 block text-[10px] font-medium uppercase tracking-[0.25em] text-zinc-500">
               Contact
             </span>
-            <h2 className="mb-4 text-4xl font-medium tracking-tight">Inquire.</h2>
+            <h2 className="iridescent-text mb-4 text-5xl font-semibold tracking-tight">Inquire.</h2>
             <p className="text-zinc-400">Secure a consultation for your next venture.</p>
           </div>
 
@@ -342,23 +331,19 @@ function Index() {
             <div className="flex justify-center pt-6">
               <button
                 type="submit"
-                className="group inline-flex items-center gap-3 rounded-full bg-zinc-100 px-10 py-4 text-sm font-medium text-zinc-950 ring-1 ring-zinc-100 transition-all hover:scale-[1.02] hover:bg-zinc-200"
+                className="group inline-flex items-center gap-3 rounded-full bg-white py-2 pl-8 pr-2 text-sm font-medium text-zinc-950 shadow-[0_10px_40px_-10px_rgba(168,85,247,0.6)] transition-all hover:scale-[1.02]"
               >
                 Send Inquiry
-                <svg
-                  className="size-4 opacity-60 transition-transform group-hover:translate-x-0.5"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                >
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M17.25 8.25L21 12l-3.75 3.75M21 12H3" />
-                </svg>
+                <span className="grid size-9 place-items-center rounded-full bg-gradient-to-br from-purple-400 to-purple-600 transition-transform group-hover:rotate-45">
+                  <svg className="size-4 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </span>
               </button>
             </div>
           </form>
         </div>
-        <div className="pointer-events-none absolute bottom-0 left-1/2 z-0 h-[400px] w-[800px] -translate-x-1/2 rounded-full bg-zinc-100/5 blur-[120px]" />
+        <div className="pointer-events-none absolute bottom-0 left-1/2 z-0 h-[400px] w-[800px] -translate-x-1/2 rounded-full bg-purple-500/20 blur-[120px]" />
       </section>
 
       {/* Footer */}
