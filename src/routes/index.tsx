@@ -63,15 +63,8 @@ function Index() {
       </nav>
 
       {/* Hero */}
-      <section id="top" className="relative isolate overflow-hidden px-6 pb-64 pt-40 md:pb-80 md:pt-48">
-        {/* Liquid ribbon background */}
-        <img
-          src={heroRender}
-          alt=""
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-x-0 -bottom-24 z-0 w-full translate-y-12 select-none object-cover opacity-90 [mask-image:linear-gradient(to_top,black_60%,transparent_100%)] md:-bottom-32"
-        />
-        <div className="pointer-events-none absolute inset-0 z-0 bg-[radial-gradient(ellipse_at_50%_30%,rgba(168,85,247,0.18),transparent_60%)]" />
+      <section id="top" className="relative isolate overflow-hidden px-6 pt-36 md:pt-44">
+        <div className="pointer-events-none absolute inset-0 z-0 bg-[radial-gradient(ellipse_at_50%_20%,rgba(168,85,247,0.18),transparent_60%)]" />
 
         <div className="relative z-10 mx-auto max-w-7xl text-center">
           <div className="reveal mb-8 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3 py-1.5 backdrop-blur-md">
@@ -86,14 +79,14 @@ function Index() {
             <span className="iridescent-text">Delivering Solutions.</span>
           </h1>
           <p
-            className="reveal mx-auto mb-12 max-w-[52ch] text-pretty text-base text-zinc-200 drop-shadow-[0_2px_12px_rgba(0,0,0,0.95)] md:text-lg"
-            style={{ animationDelay: "120ms", textShadow: "0 2px 20px rgba(0,0,0,0.9), 0 0 40px rgba(0,0,0,0.8)" }}
+            className="reveal mx-auto mb-12 max-w-[58ch] text-pretty text-base font-light leading-[1.7] tracking-[-0.005em] text-zinc-400 md:text-lg"
+            style={{ animationDelay: "120ms" }}
           >
             We turn bold ideas into modern web, mobile, AI and automation systems that don&apos;t just
             look amazing — they grow your business fast.
           </p>
           <div
-            className="reveal mb-20 flex flex-wrap items-center justify-center gap-3"
+            className="reveal flex flex-wrap items-center justify-center gap-3"
             style={{ animationDelay: "200ms" }}
           >
             <a
@@ -108,6 +101,16 @@ function Index() {
               </span>
             </a>
           </div>
+        </div>
+
+        {/* Liquid ribbon — its own block below the copy so nothing overlaps */}
+        <div className="relative z-0 mt-16 md:mt-24 overflow-hidden">
+          <img
+            src={heroRender}
+            alt=""
+            aria-hidden="true"
+            className="pointer-events-none relative left-1/2 w-[200%] max-w-none -translate-x-1/2 select-none object-contain opacity-90 md:w-full [mask-image:linear-gradient(to_bottom,black_75%,transparent_100%)]"
+          />
         </div>
       </section>
 
