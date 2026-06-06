@@ -73,8 +73,6 @@ function Index() {
             className="absolute left-1/2 bottom-0 w-[180%] max-w-none -translate-x-1/2 translate-y-[18%] select-none object-contain opacity-80 md:w-[110%] md:translate-y-[22%] [mask-image:radial-gradient(ellipse_at_center,black_45%,transparent_75%)]"
           />
         </div>
-        {/* Soft darkening behind the headline/paragraph for legibility */}
-        <div className="pointer-events-none absolute inset-0 z-[1] bg-[radial-gradient(ellipse_at_50%_38%,rgba(0,0,0,0.55),transparent_65%)]" />
 
         <div className="relative z-10 mx-auto max-w-7xl text-center">
           <div className="reveal mb-8 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3 py-1.5 backdrop-blur-md">
