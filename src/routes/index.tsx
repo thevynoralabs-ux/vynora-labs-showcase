@@ -13,23 +13,6 @@ import {
 } from "@/components/product-visuals";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "Vynora Labs, Building Products. Delivering Solutions." },
-      {
-        name: "description",
-        content:
-          "Vynora Labs is a software studio engineering high-performance web, mobile, AI, and automation systems for forward-thinking teams.",
-      },
-      { property: "og:title", content: "Vynora Labs, Building Products. Delivering Solutions." },
-      {
-        property: "og:description",
-        content:
-          "A software studio crafting precision-engineered web, mobile, AI, and automation products.",
-      },
-      { property: "og:type", content: "website" },
-    ],
-  }),
   component: Index,
 });
 
@@ -504,13 +487,18 @@ function Index() {
             <span className="font-mono text-xs text-zinc-600">© 2026</span>
           </div>
           <div className="flex gap-10">
-            {["Twitter", "LinkedIn", "GitHub"].map((s) => (
+            {[
+              { label: "Twitter", href: "#" },
+              { label: "LinkedIn", href: "https://www.linkedin.com/company/vynoralabs" },
+            ].map(({ label, href }) => (
               <a
-                key={s}
-                href="#"
+                key={label}
+                href={href}
+                target={href.startsWith("http") ? "_blank" : undefined}
+                rel={href.startsWith("http") ? "noopener noreferrer" : undefined}
                 className="text-[10px] uppercase tracking-[0.25em] text-zinc-500 transition-colors hover:text-zinc-100"
               >
-                {s}
+                {label}
               </a>
             ))}
           </div>
