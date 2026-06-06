@@ -4,6 +4,7 @@ import heroRender from "@/assets/hero-render.jpg";
 import automationGraph from "@/assets/automation-graph.jpg";
 import productEther from "@/assets/product-ether.jpg";
 import productAura from "@/assets/product-aura.jpg";
+import { WebCodeVisual, MobileVisual, NeuralVisual, AutomationVisual } from "@/components/service-visuals";
 
 export const Route = createFileRoute("/")({
   head: () => ({
