@@ -63,14 +63,15 @@ function Index() {
       </nav>
 
       {/* Hero */}
-      <section id="top" className="relative isolate overflow-hidden px-6 pb-[420px] pt-32 sm:pb-96 md:pb-80 md:pt-48">
+      <section id="top" className="relative isolate overflow-hidden px-6 pb-40 pt-32 sm:pb-56 md:pb-80 md:pt-48">
         {/* Liquid ribbon background */}
         <img
           src={heroRender}
           alt=""
           aria-hidden="true"
-          className="pointer-events-none absolute inset-x-0 bottom-0 z-0 w-full select-none object-cover opacity-90 [mask-image:linear-gradient(to_top,black_60%,transparent_100%)] md:-bottom-32 md:translate-y-12"
+          className="pointer-events-none absolute inset-x-0 -bottom-4 z-0 w-full select-none object-cover opacity-90 [mask-image:linear-gradient(to_top,black_60%,transparent_100%)] md:-bottom-32 md:translate-y-12"
         />
+
 
         <div className="pointer-events-none absolute inset-0 z-0 bg-[radial-gradient(ellipse_at_50%_30%,rgba(168,85,247,0.18),transparent_60%)]" />
 
