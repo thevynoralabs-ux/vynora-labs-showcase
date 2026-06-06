@@ -5,7 +5,9 @@ export function NexusProductVisual() {
   return (
     <div className="relative aspect-[16/10] w-full overflow-hidden rounded-xl border border-white/10 bg-gradient-to-b from-zinc-900/90 to-black p-3">
       <div className="mb-2 flex items-center justify-between border-b border-white/5 pb-2">
-        <span className="text-[9px] font-medium uppercase tracking-wider text-zinc-500">Deployments</span>
+        <span className="text-[9px] font-medium uppercase tracking-wider text-zinc-500">
+          Deployments
+        </span>
         <div className="flex items-center gap-1.5">
           <span className="size-1.5 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.8)]" />
           <span className="text-[9px] text-emerald-400/90">Healthy</span>
@@ -57,7 +59,9 @@ export function PrismProductVisual() {
   return (
     <div className="relative aspect-[16/10] w-full overflow-hidden rounded-xl border border-white/10 bg-gradient-to-b from-zinc-900/90 to-black p-3">
       <div className="mb-2 flex items-center justify-between border-b border-white/5 pb-2">
-        <span className="text-[9px] font-medium uppercase tracking-wider text-zinc-500">Analytics</span>
+        <span className="text-[9px] font-medium uppercase tracking-wider text-zinc-500">
+          Analytics
+        </span>
         <span className="text-[8px] text-purple-300/80">Live</span>
       </div>
       <div className="flex h-[calc(100%-2.25rem)] flex-col justify-end">
@@ -78,7 +82,10 @@ export function PrismProductVisual() {
           ))}
         </div>
       </div>
-      <svg className="pointer-events-none absolute bottom-7 left-2 right-2 top-10 opacity-35" preserveAspectRatio="none">
+      <svg
+        className="pointer-events-none absolute bottom-7 left-2 right-2 top-10 opacity-35"
+        preserveAspectRatio="none"
+      >
         <defs>
           <linearGradient id="prism-line" x1="0" y1="1" x2="1" y2="0">
             <stop offset="0%" stopColor="rgba(168,85,247,0)" />
@@ -108,19 +115,23 @@ export function OrionProductVisual() {
       <div className="relative min-h-[4.5rem] pr-[46%]">
         <div className="space-y-1 text-zinc-500">
           <div>
-            <span className="text-purple-300">async</span> <span className="text-sky-300">function</span>{" "}
+            <span className="text-purple-300">async</span>{" "}
+            <span className="text-sky-300">function</span>{" "}
             <span className="text-amber-200">explain</span>(repo: string) {"{"}
           </div>
           <div className="pl-2 text-zinc-600">
             <span className="text-purple-300">const</span> ctx = await loadContext(repo);
           </div>
           <div className="pl-2 text-zinc-600">
-            <span className="text-purple-300">return</span> ctx.<span className="text-emerald-300">summarize</span>();
+            <span className="text-purple-300">return</span> ctx.
+            <span className="text-emerald-300">summarize</span>();
           </div>
           <div>{"}"}</div>
         </div>
         <div className="absolute right-0 top-0 z-10 w-[44%] max-w-[132px] rounded-lg border border-purple-500/30 bg-zinc-950/95 p-2 shadow-[0_0_24px_-4px_rgba(168,85,247,0.5)] ring-1 ring-purple-400/20 backdrop-blur-sm">
-          <div className="mb-1 text-[6px] font-semibold uppercase tracking-wider text-purple-300/90">Suggestion</div>
+          <div className="mb-1 text-[6px] font-semibold uppercase tracking-wider text-purple-300/90">
+            Suggestion
+          </div>
           <div className="space-y-1 text-[7px] leading-tight text-zinc-400">
             <div className="rounded bg-purple-500/10 px-1 py-0.5 text-purple-200/90">
               Add error boundary for partial context loads.
@@ -141,10 +152,15 @@ export function VertexProductVisual() {
   ];
   return (
     <div className="relative aspect-[16/10] w-full overflow-hidden rounded-xl border border-white/10 bg-gradient-to-b from-zinc-900/90 to-black p-2.5">
-      <div className="mb-2 text-[8px] font-medium uppercase tracking-wider text-zinc-500">Pipeline</div>
+      <div className="mb-2 text-[8px] font-medium uppercase tracking-wider text-zinc-500">
+        Pipeline
+      </div>
       <div className="grid grid-cols-3 gap-1.5">
         {cols.map((col) => (
-          <div key={col.title} className="flex min-h-0 flex-col rounded-lg border border-white/5 bg-black/30 p-1">
+          <div
+            key={col.title}
+            className="flex min-h-0 flex-col rounded-lg border border-white/5 bg-black/30 p-1"
+          >
             <div className="mb-1 border-b border-white/5 pb-1 text-[6px] font-medium uppercase tracking-tight text-zinc-500">
               {col.title}
             </div>

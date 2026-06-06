@@ -104,47 +104,59 @@ export function WebCodeVisual() {
   ];
 
   const colorFor = (t: string) =>
-    t === "kw" ? "text-sky-300"
-    : t === "ty" ? "text-cyan-300"
-    : t === "fn" ? "text-amber-200"
-    : t === "st" ? "text-emerald-300"
-    : t === "n" ? "text-amber-300"
-    : t === "a" ? "text-violet-200"
-    : t === "k" ? "text-purple-300"
-    : t === "v" ? "text-emerald-300"
-    : "text-zinc-500";
+    t === "kw"
+      ? "text-sky-300"
+      : t === "ty"
+        ? "text-cyan-300"
+        : t === "fn"
+          ? "text-amber-200"
+          : t === "st"
+            ? "text-emerald-300"
+            : t === "n"
+              ? "text-amber-300"
+              : t === "a"
+                ? "text-violet-200"
+                : t === "k"
+                  ? "text-purple-300"
+                  : t === "v"
+                    ? "text-emerald-300"
+                    : "text-zinc-500";
 
   return (
     <div className="relative flex w-full shrink-0 flex-col overflow-hidden rounded-2xl border border-white/[0.1] bg-gradient-to-br from-zinc-900 via-zinc-950 to-black font-mono text-[13px] leading-[1.55] shadow-[0_24px_48px_-32px_rgba(0,0,0,0.85),inset_0_1px_0_rgba(255,255,255,0.06)] ring-1 ring-inset ring-white/[0.04] md:text-sm md:leading-relaxed">
       <div className="shrink-0 border-b border-white/[0.08] bg-black/20 px-4 pb-3 pt-4 md:px-5 md:pb-3.5 md:pt-4">
         <div className="mb-0 flex items-center gap-1.5">
-        <span className="size-2.5 rounded-full bg-rose-400/70" />
-        <span className="size-2.5 rounded-full bg-amber-400/70" />
-        <span className="size-2.5 rounded-full bg-emerald-400/70" />
-          <span className="ml-3 text-[10px] uppercase tracking-[0.2em] text-zinc-600">route.ts</span>
+          <span className="size-2.5 rounded-full bg-rose-400/70" />
+          <span className="size-2.5 rounded-full bg-amber-400/70" />
+          <span className="size-2.5 rounded-full bg-emerald-400/70" />
+          <span className="ml-3 text-[10px] uppercase tracking-[0.2em] text-zinc-600">
+            route.ts
+          </span>
         </div>
       </div>
       <div className="relative shrink-0 bg-black/35 px-4 py-3.5 md:px-5 md:py-4">
         <pre className="m-0 whitespace-pre font-mono text-[13px] leading-[1.55] md:text-sm md:leading-relaxed">
-        {lines.map((ln, i) => (
-          <div
-            key={i}
-            className="opacity-0 [animation:code-line_0.5s_ease-out_forwards]"
+          {lines.map((ln, i) => (
+            <div
+              key={i}
+              className="opacity-0 [animation:code-line_0.5s_ease-out_forwards]"
               style={{ animationDelay: `${280 + i * 90}ms` }}
-          >
-              <span className="mr-3 inline-block min-w-[1.75rem] text-right tabular-nums text-zinc-600">{i + 1}</span>
-            <span>{"  ".repeat(ln.indent)}</span>
-            {ln.tokens.map(([t, v], j) => (
+            >
+              <span className="mr-3 inline-block min-w-[1.75rem] text-right tabular-nums text-zinc-600">
+                {i + 1}
+              </span>
+              <span>{"  ".repeat(ln.indent)}</span>
+              {ln.tokens.map(([t, v], j) => (
                 <span key={j} className={colorFor(t)}>
                   {v}
                 </span>
-            ))}
+              ))}
               {i === lines.length - 1 && (
                 <span className="ml-0.5 inline-block h-[1.1em] w-1.5 translate-y-px bg-purple-300 [animation:cursor-blink_1s_steps(2)_infinite]" />
-            )}
-          </div>
-        ))}
-      </pre>
+              )}
+            </div>
+          ))}
+        </pre>
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-10 bg-gradient-to-t from-zinc-950 via-zinc-950/70 to-transparent" />
       </div>
     </div>
@@ -282,7 +294,11 @@ export function NeuralVisual() {
   }
   return (
     <div className="relative h-full w-full overflow-hidden rounded-2xl border border-white/5 bg-gradient-to-br from-zinc-950 to-black p-4">
-      <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet" className="h-full w-full max-h-full">
+      <svg
+        viewBox="0 0 100 100"
+        preserveAspectRatio="xMidYMid meet"
+        className="h-full w-full max-h-full"
+      >
         <defs>
           <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
             <stop offset="0%" stopColor="rgba(168,85,247,0.05)" />
@@ -292,7 +308,14 @@ export function NeuralVisual() {
         </defs>
         {edges.map(([x1, y1, x2, y2, i]) => (
           <g key={i}>
-            <line x1={x1} y1={y1} x2={x2} y2={y2} stroke="rgba(168,85,247,0.18)" strokeWidth={0.25} />
+            <line
+              x1={x1}
+              y1={y1}
+              x2={x2}
+              y2={y2}
+              stroke="rgba(168,85,247,0.18)"
+              strokeWidth={0.25}
+            />
             <line
               x1={x1}
               y1={y1}
@@ -316,7 +339,7 @@ export function NeuralVisual() {
                 fill="#e9d5ff"
                 style={{
                   filter: "drop-shadow(0 0 3px rgba(216,180,254,0.9))",
-                  animation: `pulse-soft 2.4s ${(ci * 0.3 + ni * 0.15)}s ease-in-out infinite`,
+                  animation: `pulse-soft 2.4s ${ci * 0.3 + ni * 0.15}s ease-in-out infinite`,
                 }}
               />
             </g>

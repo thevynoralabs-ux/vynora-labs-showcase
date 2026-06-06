@@ -4,7 +4,13 @@ import { useReveal } from "@/hooks/use-reveal";
 import heroRender from "@/assets/hero-render.jpg";
 import ceoPhoto from "@/assets/ceo.png";
 import cfoPhoto from "@/assets/cfo.png";
-import { WebCodeVisual, MobileVisual, NeuralVisual, AutomationVisual, WebDevFeatureList } from "@/components/service-visuals";
+import {
+  WebCodeVisual,
+  MobileVisual,
+  NeuralVisual,
+  AutomationVisual,
+  WebDevFeatureList,
+} from "@/components/service-visuals";
 import {
   NexusProductVisual,
   OrionProductVisual,
@@ -58,16 +64,28 @@ function Index() {
             <sup className="text-[10px] text-purple-400">®</sup>
           </a>
           <div className="hidden items-center gap-8 md:flex">
-            <a href="#top" className="text-sm text-zinc-100 transition-colors hover:text-purple-300">
+            <a
+              href="#top"
+              className="text-sm text-zinc-100 transition-colors hover:text-purple-300"
+            >
               Home
             </a>
-            <a href="#services" className="text-sm text-zinc-400 transition-colors hover:text-purple-300">
+            <a
+              href="#services"
+              className="text-sm text-zinc-400 transition-colors hover:text-purple-300"
+            >
               Services
             </a>
-            <a href="#products" className="text-sm text-zinc-400 transition-colors hover:text-purple-300">
+            <a
+              href="#products"
+              className="text-sm text-zinc-400 transition-colors hover:text-purple-300"
+            >
               Products
             </a>
-            <a href="#why" className="text-sm text-zinc-400 transition-colors hover:text-purple-300">
+            <a
+              href="#why"
+              className="text-sm text-zinc-400 transition-colors hover:text-purple-300"
+            >
               Expertise
             </a>
           </div>
@@ -81,7 +99,10 @@ function Index() {
       </nav>
 
       {/* Hero */}
-      <section id="top" className="relative isolate overflow-hidden px-6 pb-40 pt-32 sm:pb-56 md:pb-96 md:pt-48">
+      <section
+        id="top"
+        className="relative isolate overflow-hidden px-6 pb-40 pt-32 sm:pb-56 md:pb-96 md:pt-48"
+      >
         {/* Liquid ribbon background */}
         <img
           src={heroRender}
@@ -89,7 +110,6 @@ function Index() {
           aria-hidden="true"
           className="pointer-events-none absolute inset-x-0 -bottom-4 z-0 w-full select-none object-cover opacity-90 [mask-image:linear-gradient(to_top,black_60%,transparent_100%)] md:-bottom-40 md:translate-y-28 lg:translate-y-36"
         />
-
 
         <div className="pointer-events-none absolute inset-0 z-0 bg-[radial-gradient(ellipse_at_50%_30%,rgba(168,85,247,0.18),transparent_60%)]" />
 
@@ -109,8 +129,8 @@ function Index() {
             className="reveal mx-auto mb-12 max-w-[52ch] text-pretty font-['Plus_Jakarta_Sans',ui-sans-serif,sans-serif] text-base font-normal leading-relaxed tracking-[0.01em] text-zinc-300 md:text-lg md:leading-relaxed"
             style={{ animationDelay: "120ms" }}
           >
-            We turn bold ideas into modern web, mobile, AI and automation systems that don&apos;t just
-            look amazing, they grow your business fast.
+            We turn bold ideas into modern web, mobile, AI and automation systems that don&apos;t
+            just look amazing, they grow your business fast.
           </p>
           <div
             className="reveal mb-20 flex flex-wrap items-center justify-center gap-3"
@@ -122,7 +142,13 @@ function Index() {
             >
               Get In Touch
               <span className="grid size-9 place-items-center rounded-full bg-gradient-to-br from-purple-400 to-purple-600 transition-transform group-hover:rotate-45">
-                <svg className="size-4 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
+                <svg
+                  className="size-4 text-white"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.2"
+                >
                   <path strokeLinecap="round" strokeLinejoin="round" d="M7 17L17 7M9 7h8v8" />
                 </svg>
               </span>
@@ -144,8 +170,8 @@ function Index() {
               </h2>
             </div>
             <p className="max-w-sm text-pretty text-zinc-400">
-              From foundational platforms to autonomous systems, every engagement is engineered with the
-              same attention to detail.
+              From foundational platforms to autonomous systems, every engagement is engineered with
+              the same attention to detail.
             </p>
           </div>
 
@@ -170,7 +196,8 @@ function Index() {
                   <WebDevFeatureList />
                 </div>
                 <p className="max-w-[44ch] shrink-0 text-pretty text-base leading-relaxed text-zinc-400">
-                  From headless architectures to real-time interactive systems, we build foundations that scale with your vision.
+                  From headless architectures to real-time interactive systems, we build foundations
+                  that scale with your vision.
                 </p>
               </article>
             </div>
@@ -219,7 +246,8 @@ function Index() {
                   <div className="min-h-0 shrink-0">
                     <h3 className="mb-2 text-2xl font-medium tracking-tight">AI Agents</h3>
                     <p className="text-pretty text-base leading-relaxed text-zinc-400">
-                      Custom LLM integrations and intelligent agents for end-to-end cognitive workflows.
+                      Custom LLM integrations and intelligent agents for end-to-end cognitive
+                      workflows.
                     </p>
                   </div>
                 </article>
@@ -227,21 +255,30 @@ function Index() {
             </div>
 
             {/* Automation — full width bottom */}
-            <div className="reveal md:col-span-6 lg:col-span-12" style={{ animationDelay: "160ms" }}>
+            <div
+              className="reveal md:col-span-6 lg:col-span-12"
+              style={{ animationDelay: "160ms" }}
+            >
               <article className="bento-card group flex h-full min-h-[240px] flex-col items-stretch gap-6 overflow-hidden p-8 md:flex-row md:p-10">
                 <div className="flex min-h-0 flex-1 flex-col justify-between gap-6">
                   <div>
                     <span className="mb-3 block text-[10px] font-medium uppercase tracking-[0.25em] text-purple-300/70">
                       04 — Automation
                     </span>
-                    <h3 className="mb-3 text-3xl font-medium tracking-tight">Intelligent Automation</h3>
+                    <h3 className="mb-3 text-3xl font-medium tracking-tight">
+                      Intelligent Automation
+                    </h3>
                     <p className="max-w-[48ch] text-pretty text-base leading-relaxed text-zinc-400">
-                      Eliminating operational friction through custom middleware and autonomous service orchestration.
+                      Eliminating operational friction through custom middleware and autonomous
+                      service orchestration.
                     </p>
                   </div>
                   <div className="flex flex-wrap gap-2">
                     {["Zapier", "n8n", "Webhooks", "Cron", "LLM Tools"].map((t) => (
-                      <span key={t} className="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-[10px] uppercase tracking-widest text-zinc-400">
+                      <span
+                        key={t}
+                        className="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-[10px] uppercase tracking-widest text-zinc-400"
+                      >
                         {t}
                       </span>
                     ))}
@@ -263,7 +300,9 @@ function Index() {
             <h2 className="iridescent-text mb-4 text-balance text-4xl font-bold tracking-tight md:text-5xl lg:text-6xl">
               Our Products
             </h2>
-            <p className="text-pretty text-lg text-zinc-400 md:text-xl">Built in-house. Designed to scale.</p>
+            <p className="text-pretty text-lg text-zinc-400 md:text-xl">
+              Built in-house. Designed to scale.
+            </p>
           </div>
 
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:gap-6">
@@ -291,18 +330,20 @@ function Index() {
             ].map((p, i) => {
               const Visual = p.visual;
               return (
-              <article
-                key={p.name}
-                className="bento-card reveal group flex flex-col p-8 md:p-10"
-                style={{ animationDelay: `${i * 80}ms` }}
-              >
-                <div className="mb-5 w-full">
-                  <Visual />
-                </div>
-                <h3 className="mb-4 text-2xl font-bold tracking-tight text-zinc-50 md:text-3xl">{p.name}</h3>
-                <p className="text-pretty text-base leading-relaxed text-zinc-400">{p.desc}</p>
-              </article>
-            );
+                <article
+                  key={p.name}
+                  className="bento-card reveal group flex flex-col p-8 md:p-10"
+                  style={{ animationDelay: `${i * 80}ms` }}
+                >
+                  <div className="mb-5 w-full">
+                    <Visual />
+                  </div>
+                  <h3 className="mb-4 text-2xl font-bold tracking-tight text-zinc-50 md:text-3xl">
+                    {p.name}
+                  </h3>
+                  <p className="text-pretty text-base leading-relaxed text-zinc-400">{p.desc}</p>
+                </article>
+              );
             })}
           </div>
         </div>
@@ -315,7 +356,9 @@ function Index() {
             <h2 className="iridescent-text mb-4 text-balance text-4xl font-bold tracking-tight md:text-5xl lg:text-6xl">
               The Team
             </h2>
-            <p className="text-pretty text-lg text-zinc-400 md:text-xl">The people building Vynora Labs.</p>
+            <p className="text-pretty text-lg text-zinc-400 md:text-xl">
+              The people building Vynora Labs.
+            </p>
           </div>
 
           <div className="mx-auto grid max-w-5xl grid-cols-1 gap-6 sm:grid-cols-3 sm:gap-8">
@@ -363,12 +406,16 @@ function Index() {
                       role="img"
                       aria-label={m.alt}
                     >
-                      <span className="text-5xl font-bold tracking-tight text-purple-400/35">M</span>
+                      <span className="text-5xl font-bold tracking-tight text-purple-400/35">
+                        M
+                      </span>
                     </div>
                   )}
                 </div>
                 <h3 className="mb-1.5 text-xl font-bold text-zinc-50 md:text-2xl">{m.name}</h3>
-                <p className="text-sm font-medium text-purple-300/55 md:text-[0.9375rem]">{m.title}</p>
+                <p className="text-sm font-medium text-purple-300/55 md:text-[0.9375rem]">
+                  {m.title}
+                </p>
               </article>
             ))}
           </div>
@@ -385,7 +432,9 @@ function Index() {
             { n: "100%", l: "In-House Talent" },
           ].map((s, i) => (
             <div key={s.l} className="reveal" style={{ animationDelay: `${i * 80}ms` }}>
-              <p className="iridescent-text mb-2 text-5xl font-semibold tracking-tighter md:text-6xl">{s.n}</p>
+              <p className="iridescent-text mb-2 text-5xl font-semibold tracking-tighter md:text-6xl">
+                {s.n}
+              </p>
               <p className="text-[10px] uppercase tracking-[0.25em] text-zinc-500">{s.l}</p>
             </div>
           ))}
@@ -458,7 +507,9 @@ function Index() {
               <p className="text-center text-sm text-emerald-400">Message sent successfully</p>
             )}
             {contactFeedback === "error" && (
-              <p className="text-center text-sm text-red-400">Something went wrong, please try again.</p>
+              <p className="text-center text-sm text-red-400">
+                Something went wrong, please try again.
+              </p>
             )}
             <div className="flex justify-center pt-6">
               <button
@@ -468,7 +519,13 @@ function Index() {
               >
                 {contactSubmitting ? "Sending…" : "Send Inquiry"}
                 <span className="grid size-9 place-items-center rounded-full bg-gradient-to-br from-purple-400 to-purple-600 transition-transform group-hover:rotate-45">
-                  <svg className="size-4 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
+                  <svg
+                    className="size-4 text-white"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2.2"
+                  >
                     <path strokeLinecap="round" strokeLinejoin="round" d="M7 17L17 7M9 7h8v8" />
                   </svg>
                 </span>
