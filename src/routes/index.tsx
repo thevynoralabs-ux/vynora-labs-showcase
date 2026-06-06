@@ -4,6 +4,7 @@ import heroRender from "@/assets/hero-render.jpg";
 import automationGraph from "@/assets/automation-graph.jpg";
 import productEther from "@/assets/product-ether.jpg";
 import productAura from "@/assets/product-aura.jpg";
+import { WebCodeVisual, MobileVisual, NeuralVisual, AutomationVisual } from "@/components/service-visuals";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -131,71 +132,93 @@ function Index() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
-            <div className="reveal lg:col-span-8">
-              <article className="group glass-card flex h-full flex-col justify-between overflow-hidden rounded-[24px] p-10 ring-1 ring-white/5 transition-all duration-500 hover:ring-white/15 md:p-12">
+          <div className="grid grid-cols-1 gap-5 md:grid-cols-6 md:gap-6 lg:grid-cols-12">
+            {/* Web Development — large, left */}
+            <div className="reveal md:col-span-6 lg:col-span-7 lg:row-span-2">
+              <article className="bento-card group flex h-full min-h-[460px] flex-col overflow-hidden p-8 md:p-10">
+                <div className="mb-6 flex items-start justify-between gap-4">
+                  <div>
+                    <span className="mb-3 block text-[10px] font-medium uppercase tracking-[0.25em] text-purple-300/70">
+                      01 — Web Development
+                    </span>
+                    <h3 className="max-w-[18ch] text-balance text-3xl font-medium tracking-tight md:text-4xl">
+                      Web Architecture & Future-Proof Platforms
+                    </h3>
+                  </div>
+                </div>
+                <div className="mb-6 min-h-[200px] flex-1">
+                  <WebCodeVisual />
+                </div>
+                <p className="max-w-[44ch] text-pretty text-sm text-zinc-400 md:text-base">
+                  From headless architectures to real-time interactive systems, we build foundations that scale with your vision.
+                </p>
+              </article>
+            </div>
+
+            {/* Mobile — top right */}
+            <div className="reveal md:col-span-3 lg:col-span-5" style={{ animationDelay: "80ms" }}>
+              <article className="bento-card group flex h-full min-h-[220px] flex-row items-stretch gap-6 overflow-hidden p-6 md:p-8">
+                <div className="flex flex-1 flex-col justify-between">
+                  <span className="block text-[10px] font-medium uppercase tracking-[0.25em] text-purple-300/70">
+                    02 — Mobile
+                  </span>
+                  <div>
+                    <h3 className="mb-2 text-2xl font-medium tracking-tight">Mobile Apps</h3>
+                    <p className="text-pretty text-sm leading-relaxed text-zinc-400">
+                      Native performance, seamless UX. iOS and Android, zero compromise.
+                    </p>
+                  </div>
+                </div>
+                <div className="w-[140px] shrink-0">
+                  <MobileVisual />
+                </div>
+              </article>
+            </div>
+
+            {/* AI — mid right */}
+            <div className="reveal md:col-span-3 lg:col-span-5" style={{ animationDelay: "120ms" }}>
+              <article className="bento-card group flex h-full min-h-[220px] flex-col overflow-hidden p-6 md:p-8">
+                <div className="mb-4 flex items-center justify-between">
+                  <span className="block text-[10px] font-medium uppercase tracking-[0.25em] text-purple-300/70">
+                    03 — Intelligence
+                  </span>
+                  <span className="font-mono text-[10px] text-zinc-600">/neural</span>
+                </div>
+                <div className="mb-4 min-h-[110px] flex-1">
+                  <NeuralVisual />
+                </div>
                 <div>
-                  <span className="mb-4 block text-[10px] font-medium uppercase tracking-[0.25em] text-zinc-500">
-                    Web Development
-                  </span>
-                  <h3 className="mb-6 max-w-[16ch] text-balance text-3xl font-medium tracking-tight md:text-4xl">
-                    Web Architecture & Future-Proof Platforms
-                  </h3>
-                </div>
-                <p className="max-w-[44ch] text-pretty text-zinc-400 md:text-lg">
-                  From headless architectures to real-time interactive systems, we build foundations
-                  that scale with your vision.
-                </p>
-              </article>
-            </div>
-
-            <div className="reveal lg:col-span-4" style={{ animationDelay: "80ms" }}>
-              <article className="group glass-card flex h-full flex-col rounded-[24px] p-10 transition-all duration-500 hover:border-purple-400/30">
-                <div className="mb-8 grid size-10 place-items-center rounded-lg bg-gradient-to-br from-purple-500/30 to-purple-800/30 ring-1 ring-purple-400/20">
-                  <div className="size-4 rounded-sm bg-gradient-to-br from-purple-300 to-purple-500" />
-                </div>
-                <h3 className="mb-3 text-2xl font-medium tracking-tight">Mobile Apps</h3>
-                <p className="text-pretty text-sm leading-relaxed text-zinc-400">
-                  Native performance meets seamless UX. We build for iOS and Android with zero compromise
-                  on quality.
-                </p>
-              </article>
-            </div>
-
-            <div className="reveal lg:col-span-4" style={{ animationDelay: "120ms" }}>
-              <article className="group glass-card flex h-full flex-col rounded-[24px] p-10 transition-all duration-500 hover:border-purple-400/30">
-                <div className="mb-8 grid size-10 place-items-center rounded-lg bg-gradient-to-br from-purple-500/30 to-purple-800/30 ring-1 ring-purple-400/20">
-                  <div className="size-4 rounded-full border-2 border-purple-200" />
-                </div>
-                <h3 className="mb-3 text-2xl font-medium tracking-tight">AI Agents</h3>
-                <p className="text-pretty text-sm leading-relaxed text-zinc-400">
-                  Custom LLM integrations and intelligent agents that automate complex cognitive workflows
-                  end-to-end.
-                </p>
-              </article>
-            </div>
-
-            <div className="reveal lg:col-span-8" style={{ animationDelay: "160ms" }}>
-              <article className="group glass-card flex h-full flex-col items-center gap-10 overflow-hidden rounded-[24px] p-10 ring-1 ring-white/5 transition-all duration-500 hover:ring-white/15 md:flex-row md:p-12">
-                <div className="flex-1">
-                  <span className="mb-4 block text-[10px] font-medium uppercase tracking-[0.25em] text-zinc-500">
-                    Automation
-                  </span>
-                  <h3 className="mb-4 text-3xl font-medium tracking-tight">Intelligent Automation</h3>
-                  <p className="text-pretty text-zinc-400">
-                    Eliminating operational friction through custom middleware and autonomous service
-                    orchestration.
+                  <h3 className="mb-1 text-2xl font-medium tracking-tight">AI Agents</h3>
+                  <p className="text-pretty text-sm leading-relaxed text-zinc-400">
+                    Custom LLM integrations and intelligent agents for end-to-end cognitive workflows.
                   </p>
                 </div>
-                <div className="w-full overflow-hidden rounded-[16px] outline outline-1 -outline-offset-1 outline-white/5 md:w-1/2">
-                  <img
-                    src={automationGraph}
-                    alt="Automation node graph"
-                    width={1024}
-                    height={768}
-                    loading="lazy"
-                    className="aspect-[4/3] w-full object-cover"
-                  />
+              </article>
+            </div>
+
+            {/* Automation — full width bottom */}
+            <div className="reveal md:col-span-6 lg:col-span-12" style={{ animationDelay: "160ms" }}>
+              <article className="bento-card group flex h-full min-h-[240px] flex-col items-stretch gap-6 overflow-hidden p-8 md:flex-row md:p-10">
+                <div className="flex flex-1 flex-col justify-between">
+                  <div>
+                    <span className="mb-3 block text-[10px] font-medium uppercase tracking-[0.25em] text-purple-300/70">
+                      04 — Automation
+                    </span>
+                    <h3 className="mb-3 text-3xl font-medium tracking-tight">Intelligent Automation</h3>
+                    <p className="max-w-[48ch] text-pretty text-zinc-400">
+                      Eliminating operational friction through custom middleware and autonomous service orchestration.
+                    </p>
+                  </div>
+                  <div className="mt-6 flex flex-wrap gap-2">
+                    {["Zapier", "n8n", "Webhooks", "Cron", "LLM Tools"].map((t) => (
+                      <span key={t} className="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-[10px] uppercase tracking-widest text-zinc-400">
+                        {t}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+                <div className="min-h-[180px] w-full md:w-1/2">
+                  <AutomationVisual />
                 </div>
               </article>
             </div>
