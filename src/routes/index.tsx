@@ -4,6 +4,10 @@ import { useReveal } from "@/hooks/use-reveal";
 import heroRender from "@/assets/hero-render.jpg";
 import ceoPhoto from "@/assets/ceo.png";
 import cfoPhoto from "@/assets/cfo.png";
+import office1 from "@/assets/office1.png";
+import office2 from "@/assets/office2.png";
+import office3 from "@/assets/office3.png";
+import { OurSpaceCarousel } from "@/components/our-space-carousel";
 import {
   WebCodeVisual,
   MobileVisual,
@@ -361,7 +365,7 @@ function Index() {
             </p>
           </div>
 
-          <div className="mx-auto grid max-w-5xl grid-cols-1 gap-6 sm:grid-cols-3 sm:gap-8">
+          <div className="mx-auto grid max-w-6xl grid-cols-1 gap-12 sm:grid-cols-3 sm:gap-6 md:gap-10 lg:gap-14">
             {[
               {
                 key: "ceo",
@@ -387,37 +391,74 @@ function Index() {
             ].map((m, i) => (
               <article
                 key={m.key}
-                className="bento-card reveal group flex flex-col items-center p-8 text-center transition-[transform,box-shadow] duration-300 hover:shadow-[0_0_48px_-16px_rgba(168,85,247,0.35)] md:p-10"
+                className="reveal group relative flex flex-col items-center text-center"
                 style={{ animationDelay: `${i * 90}ms` }}
               >
-                <div className="mb-5 w-full max-w-[240px] overflow-hidden rounded-2xl border border-white/10 bg-zinc-900/80 shadow-inner ring-1 ring-white/5 aspect-square transition-[box-shadow,border-color,transform] duration-300 group-hover:scale-[1.02] group-hover:border-purple-400/35 group-hover:shadow-[0_0_40px_-8px_rgba(168,85,247,0.45)]">
-                  {m.photo ? (
-                    <img
-                      src={m.photo}
-                      alt={m.alt}
-                      width={440}
-                      height={440}
-                      loading="lazy"
-                      className="h-full w-full object-cover object-center"
-                    />
-                  ) : (
-                    <div
-                      className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-zinc-800 via-zinc-900 to-black"
-                      role="img"
-                      aria-label={m.alt}
-                    >
-                      <span className="text-5xl font-bold tracking-tight text-purple-400/35">
-                        M
-                      </span>
-                    </div>
-                  )}
+                <div className="relative mb-6 w-full max-w-[min(100%,240px)] sm:max-w-[min(100%,200px)] md:max-w-[220px] lg:max-w-[240px]">
+                  <div
+                    className="aspect-[3/4] w-full overflow-hidden rounded-[1.75rem] shadow-[0_24px_48px_-20px_rgba(0,0,0,0.85)] ring-1 ring-white/[0.07] transition-[transform,box-shadow,ring-color] duration-500 ease-out will-change-transform md:rounded-[2rem] group-hover:-translate-y-1 group-hover:shadow-[0_28px_56px_-18px_rgba(168,85,247,0.22)] group-hover:ring-purple-400/25"
+                  >
+                    {m.photo ? (
+                      <img
+                        src={m.photo}
+                        alt={m.alt}
+                        width={480}
+                        height={640}
+                        loading="lazy"
+                        className="h-full w-full object-cover object-[center_18%] scale-[1.02] transition-transform duration-500 group-hover:scale-105"
+                      />
+                    ) : (
+                      <div
+                        className="relative flex h-full w-full flex-col items-center justify-center overflow-hidden bg-gradient-to-b from-zinc-800/90 via-zinc-950 to-black"
+                        role="img"
+                        aria-label={m.alt}
+                      >
+                        <div className="pointer-events-none absolute -left-1/3 top-1/4 h-[70%] w-[90%] rounded-full bg-purple-500/25 blur-[48px]" />
+                        <div className="pointer-events-none absolute -right-1/4 bottom-0 h-1/2 w-3/4 rounded-full bg-violet-600/15 blur-[40px]" />
+                        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(255,255,255,0.06),transparent_55%)]" />
+                        <span className="relative text-5xl font-light tracking-tight text-white/[0.12] md:text-6xl">
+                          M
+                        </span>
+                      </div>
+                    )}
+                  </div>
+                  <div
+                    className="pointer-events-none absolute -inset-px -z-10 rounded-[1.85rem] bg-gradient-to-b from-purple-500/12 via-transparent to-transparent opacity-0 blur-sm transition-opacity duration-500 group-hover:opacity-100 md:rounded-[2.05rem]"
+                    aria-hidden
+                  />
                 </div>
-                <h3 className="mb-1.5 text-xl font-bold text-zinc-50 md:text-2xl">{m.name}</h3>
-                <p className="text-sm font-medium text-purple-300/55 md:text-[0.9375rem]">
+                <h3 className="mb-1 text-xl font-semibold tracking-tight text-zinc-50 md:text-2xl">{m.name}</h3>
+                <p className="max-w-[18ch] text-pretty text-xs font-medium uppercase leading-relaxed tracking-[0.2em] text-zinc-500 md:text-[11px]">
                   {m.title}
                 </p>
               </article>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Our Space */}
+      <section id="our-space" className="relative z-10 px-6 py-32 md:py-40">
+        <div className="mx-auto max-w-7xl">
+          <div className="reveal mb-12 text-center md:mb-16">
+            <span className="mb-4 block text-[10px] font-medium uppercase tracking-[0.25em] text-zinc-500">
+              Workspace
+            </span>
+            <h2 className="iridescent-text mb-4 text-balance text-4xl font-bold tracking-tight md:text-5xl lg:text-6xl">
+              Our Space
+            </h2>
+            <p className="text-pretty text-lg text-zinc-400 md:text-xl">
+              Where we design, build, and ship.
+            </p>
+          </div>
+          <div className="reveal" style={{ animationDelay: "100ms" }}>
+            <OurSpaceCarousel
+              images={[
+                { src: office1, alt: "Vynora Labs office space, view one" },
+                { src: office2, alt: "Vynora Labs office space, view two" },
+                { src: office3, alt: "Vynora Labs office space, view three" },
+              ]}
+            />
           </div>
         </div>
       </section>
